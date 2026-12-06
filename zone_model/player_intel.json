@@ -1,7 +1,59 @@
 {
-  "updated_at": "2026-12-06T02:12:31.380566+00:00",
-  "signal_count": 3368,
+  "updated_at": "2026-12-06T11:39:20.071403+00:00",
+  "signal_count": 3371,
   "signals": [
+    {
+      "player": "Joel Embiid",
+      "team": "Unknown",
+      "sport": "nba",
+      "signal_type": "injury",
+      "headline": "76ers&#039; Joel Embiid admits he &#039;didn&#039;t want to be around basketball&#039; as he endured injuries in recent ",
+      "excerpt": "76ers&#039; Joel Embiid admits he &#039;didn&#039;t want to be around basketball&#039; as he endured injuries in recent seasons Embiid was blunt about his mental state as he sat for prolonged periods in recent seasons with knee problems",
+      "source": "CBS NBA",
+      "url": "https://www.cbssports.com/nba/news/76ers-joel-embiid-knee-injuries-lebron-james-tyrese-maxey/",
+      "confidence": 0.75,
+      "prop_impact": "under",
+      "detected_at": "2026-12-06T11:39:02.589306+00:00"
+    },
+    {
+      "player": "Brock Purdy",
+      "team": "Unknown",
+      "sport": "nfl",
+      "signal_type": "injury",
+      "headline": "NFL Week 13 injury report: 49ers&#039; Deebo Samuel out, Jaguars missing key pieces on offense Get the latest Week 13 in",
+      "excerpt": "NFL Week 13 injury report: 49ers&#039; Deebo Samuel out, Jaguars missing key pieces on offense Get the latest Week 13 injury updates on Brock Purdy, Joe Burrow, Will Anderson Jr., the banged-up Giants and other notable NFL players",
+      "source": "CBS NFL",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
+      "confidence": 0.75,
+      "prop_impact": "under",
+      "detected_at": "2026-12-06T11:39:01.733062+00:00"
+    },
+    {
+      "player": "Joe Burrow",
+      "team": "Unknown",
+      "sport": "nfl",
+      "signal_type": "injury",
+      "headline": "NFL Week 13 injury report: 49ers&#039; Deebo Samuel out, Jaguars missing key pieces on offense Get the latest Week 13 in",
+      "excerpt": "NFL Week 13 injury report: 49ers&#039; Deebo Samuel out, Jaguars missing key pieces on offense Get the latest Week 13 injury updates on Brock Purdy, Joe Burrow, Will Anderson Jr., the banged-up Giants and other notable NFL players",
+      "source": "CBS NFL",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
+      "confidence": 0.75,
+      "prop_impact": "under",
+      "detected_at": "2026-12-06T11:39:01.733044+00:00"
+    },
+    {
+      "player": "Brock Purdy",
+      "team": "Unknown",
+      "sport": "nfl",
+      "signal_type": "injury",
+      "headline": "Brock Purdy arrives in New Jersey, is upgraded from questionable Purdy flew separately from San Francisco.",
+      "excerpt": "Brock Purdy arrives in New Jersey, is upgraded from questionable Purdy flew separately from San Francisco.",
+      "source": "PFT",
+      "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brock-purdy-arrives-in-new-jersey-is-upgraded-from-questionable",
+      "confidence": 0.78,
+      "prop_impact": "under",
+      "detected_at": "2026-12-06T11:38:55.764260+00:00"
+    },
     {
       "player": "Paul George",
       "team": "Unknown",
@@ -43772,19 +43824,6 @@
       "confidence": 0.78,
       "prop_impact": "under",
       "detected_at": "2026-09-07T12:10:40.210346+00:00"
-    },
-    {
-      "player": "Jalen Hurts",
-      "team": "Unknown",
-      "sport": "nfl",
-      "signal_type": "injury",
-      "headline": "&quot;My Guys&quot; For 2026 Fantasy Football - Thunder Dan&#039;s Favorite Draft Picks No preseason is complete without",
-      "excerpt": "&quot;My Guys&quot; For 2026 Fantasy Football - Thunder Dan&#039;s Favorite Draft Picks No preseason is complete without going on the record with your favorite players for the upcoming season. Last year I had a few nice hits with Jaxon Smith-Njigba and Tyler Warren having big seasons, but I also whi",
-      "source": "RotoBaller NFL",
-      "url": "https://www.rotoballer.com/must-have-fantasy-football-values-sleeper-picks-my-guys-thunderdan/1898502",
-      "confidence": 0.72,
-      "prop_impact": "under",
-      "detected_at": "2026-09-07T04:06:01.970030+00:00"
     }
   ],
   "_alert_cooldowns": {
@@ -43843,7 +43882,7 @@
     "Jazz Chisholm|injury": "2026-12-06T02:12:31.380204+00:00",
     "Red Sox|pitcher_scratch": "2026-09-01T00:30:59.876959+00:00",
     "CJ Abrams|injury": "2026-09-01T00:30:59.876959+00:00",
-    "Joe Burrow|injury": "2026-12-06T02:12:31.380204+00:00",
+    "Joe Burrow|injury": "2026-12-06T11:39:20.071120+00:00",
     "Yordan Alvarez|usage_up": "2026-11-13T01:44:32.917690+00:00",
     "Freddy Peralta|usage_up": "2026-11-27T01:38:04.875735+00:00",
     "Julio Rodriguez|injury": "2026-10-06T05:55:47.272963+00:00",
@@ -43909,7 +43948,7 @@
     "Breece Hall|positive": "2026-11-05T23:30:12.031704+00:00",
     "Spencer Strider|usage_up": "2026-09-10T20:43:27.285732+00:00",
     "Zay Flowers|positive": "2026-09-10T23:03:00.920821+00:00",
-    "Brock Purdy|injury": "2026-12-05T02:50:27.368811+00:00",
+    "Brock Purdy|injury": "2026-12-06T11:39:20.071120+00:00",
     "Matthew Stafford|injury": "2026-12-04T09:34:11.966074+00:00",
     "Kyler Murray|positive": "2026-11-12T02:10:42.485439+00:00",
     "Puka Nacua|injury": "2026-12-01T15:32:05.618040+00:00",
@@ -44011,7 +44050,7 @@
     "Lions|qb_scratch": "2026-10-05T21:56:17.436006+00:00",
     "Jordan Walker|activation": "2026-10-07T10:05:13.615714+00:00",
     "Freddy Peralta|injury": "2026-12-05T20:14:17.696672+00:00",
-    "Joel Embiid|injury": "2026-12-05T02:50:27.368811+00:00",
+    "Joel Embiid|injury": "2026-12-06T11:39:20.071120+00:00",
     "Dak Prescott|injury": "2026-11-23T01:29:24.333483+00:00",
     "Rhamondre Stevenson|injury": "2026-11-14T10:00:46.027021+00:00",
     "Marvin Harrison Jr|injury": "2026-12-04T09:34:11.966074+00:00",
