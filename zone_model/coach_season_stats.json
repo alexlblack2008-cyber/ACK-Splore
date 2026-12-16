@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:55:40.424093+00:00",
+  "updated_at": "2026-12-16T23:22:11.767667+00:00",
   "season_date": "2026-12-16",
   "nfl": {
     "Arizona Cardinals": {
@@ -478,7 +478,7 @@
       "tov_rate": 0.0,
       "oreb_rate": 0.0,
       "three_rate": 0.0,
-      "blocks_per_game": 5.04,
+      "blocks_per_game": 5.0,
       "pts_per_game_adj": 0.0,
       "pace_adj": 0.0,
       "defensive_intensity": 0.5,
@@ -510,7 +510,7 @@
       "tov_rate": 0.0,
       "oreb_rate": 0.0,
       "three_rate": 0.0,
-      "blocks_per_game": 4.52,
+      "blocks_per_game": 4.42,
       "pts_per_game_adj": 0.0,
       "pace_adj": 0.0,
       "defensive_intensity": 0.5,
@@ -766,7 +766,7 @@
       "tov_rate": 0.0,
       "oreb_rate": 0.0,
       "three_rate": 0.0,
-      "blocks_per_game": 5.6,
+      "blocks_per_game": 5.46,
       "pts_per_game_adj": 0.0,
       "pace_adj": 0.0,
       "defensive_intensity": 0.5,
@@ -798,7 +798,7 @@
       "tov_rate": 0.0,
       "oreb_rate": 0.0,
       "three_rate": 0.0,
-      "blocks_per_game": 6.58,
+      "blocks_per_game": 6.41,
       "pts_per_game_adj": 0.0,
       "pace_adj": 0.0,
       "defensive_intensity": 0.5,
