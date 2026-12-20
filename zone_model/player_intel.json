@@ -1,7 +1,33 @@
 {
-  "updated_at": "2026-12-20T04:34:48.817244+00:00",
-  "signal_count": 3096,
+  "updated_at": "2026-12-20T11:54:04.446140+00:00",
+  "signal_count": 3098,
   "signals": [
+    {
+      "player": "Kawhi Leonard",
+      "team": "Unknown",
+      "sport": "nba",
+      "signal_type": "injury",
+      "headline": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured Plus uncertainty arou",
+      "excerpt": "College Football Playoff first-round picks; Thomas Castellanos cleared to play; Mike Evans injured Plus uncertainty around Kawhi Leonard and Bucky Irving",
+      "source": "CBS NBA",
+      "url": "https://www.cbssports.com/college-football/news/college-football-playoff-picks-cfp-thomas-castellanos-texas-tech-49ers-chargers-tnf-mike-evans-injury/",
+      "confidence": 0.75,
+      "prop_impact": "under",
+      "detected_at": "2026-12-20T11:53:46.914335+00:00"
+    },
+    {
+      "player": "Jahmyr Gibbs",
+      "team": "Unknown",
+      "sport": "nfl",
+      "signal_type": "injury",
+      "headline": "NFL Week 15 injury report: Lions&#039; Jahmyr Gibbs back in action, Rams&#039; Myles Garrett questionable The Jacksonvil",
+      "excerpt": "NFL Week 15 injury report: Lions&#039; Jahmyr Gibbs back in action, Rams&#039; Myles Garrett questionable The Jacksonville Jaguars will be without quarterback Trevor Lawrence (concussion)",
+      "source": "CBS NFL",
+      "url": "https://www.cbssports.com/nfl/news/nfl-week-15-injury-report-lions-jahmyr-gibbs-back-rams-myles-garrett-questionable/",
+      "confidence": 0.75,
+      "prop_impact": "under",
+      "detected_at": "2026-12-20T11:53:46.244710+00:00"
+    },
     {
       "player": "Stephen Curry",
       "team": "Unknown",
@@ -40267,7 +40293,7 @@
     "Vladimir Guerrero Jr|injury": "2026-09-29T05:20:46.959817+00:00",
     "Klay Thompson|injury": "2026-10-29T09:43:20.775672+00:00",
     "Jaylen Brown|injury": "2026-11-16T21:52:40.513053+00:00",
-    "Kawhi Leonard|injury": "2026-12-19T04:45:30.239934+00:00",
+    "Kawhi Leonard|injury": "2026-12-20T11:54:04.445929+00:00",
     "LeBron James|injury": "2026-11-12T19:46:13.207520+00:00",
     "Bradley Beal|injury": "2026-09-02T11:03:02.789766+00:00",
     "Dolphins|suspension": "2026-08-28T15:12:52.988716+00:00",
@@ -40452,7 +40478,7 @@
     "Justin Jefferson|injury": "2026-12-08T04:10:40.969159+00:00",
     "Garrett Wilson|injury": "2026-11-13T19:28:48.322285+00:00",
     "Russell Wilson|injury": "2026-11-13T19:28:48.322285+00:00",
-    "Jahmyr Gibbs|injury": "2026-12-19T04:45:30.239934+00:00",
+    "Jahmyr Gibbs|injury": "2026-12-20T11:54:04.445929+00:00",
     "Max Fried|usage_up": "2026-09-30T09:32:51.570683+00:00",
     "Gerrit Cole|usage_up": "2026-09-30T09:32:51.570683+00:00",
     "Jake Ferguson|injury": "2026-11-25T07:59:36.335025+00:00",
